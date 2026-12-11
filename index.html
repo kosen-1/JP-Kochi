@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#080818">
+  <meta name="description" content="QSO One Beacon のルーム JP-Kochi の入口（試験運用中）。JR5YHK 南国市デジタル通信ハムクラブ">
+  <title>JP-Kochi</title>
+  <style>
+    /* 色は KOSEN-1 Tracker にそろえる */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+      background: #080818; color: #dde0ff; min-height: 100vh; line-height: 1.6;
+      padding: env(safe-area-inset-top) 16px env(safe-area-inset-bottom);
+      -webkit-text-size-adjust: 100%;
+    }
+    header, main { max-width: 480px; margin: 0 auto; }
+    header { display: flex; align-items: center; justify-content: space-between; padding: 8px 0 6px; border-bottom: 1px solid #2a2a5a; }
+    header h1 { font-size: 17px; font-weight: 600; }
+    .badge { background: #1d4ed8; color: #fff; font-size: 15px; font-weight: 600; padding: 0 8px; border-radius: 4px; }
+    main { padding: 18px 0 32px; }
+
+    .hero { text-align: center; margin-bottom: 16px; }
+    .hero .lead { font-size: 16px; color: #b0b6e0; }
+    .hero .big { font-size: clamp(20px, 6.2vw, 29px); font-weight: 700; color: #fff; line-height: 1.35; white-space: nowrap; }
+    .hero .trial { font-size: 14px; color: #fcd34d; margin-top: 2px; }
+
+    .btns { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+    .btns a {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      min-height: 104px; border-radius: 12px; border: 2px solid transparent;
+      color: #fff; text-decoration: none; -webkit-tap-highlight-color: transparent;
+    }
+    .btns b { font-size: 28px; line-height: 1.2; }
+    .btns span { font-size: 13px; margin-top: 2px; }
+    .listen { background: #1d4ed8; }
+    .qso { background: #b45309; }
+    .btns a:active { filter: brightness(1.25); }
+    a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+    .url { display: block; text-align: center; font-size: 14px; color: #8fb4ff; padding: 8px 0; margin-bottom: 8px; overflow-wrap: anywhere; }
+
+    .card { background: #11112e; border: 1px solid #2a2a5a; border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; font-size: 14px; }
+    .card strong { color: #fcd34d; }
+    .card .call { font-size: 20px; font-weight: 700; color: #fff; margin-top: 8px; }
+    .card .en { color: #a5abda; font-size: 13px; margin-top: 10px; padding-top: 10px; border-top: 1px solid #2a2a5a; }
+    .card h2 { font-size: 14px; color: #c8ccf0; margin-bottom: 4px; }
+    .card dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; font-size: 13px; color: #b0b6e0; }
+    .card dt { font-weight: 700; color: #fff; }
+    .card dd a { color: #8fb4ff; white-space: nowrap; display: inline-block; padding: 4px 0; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>📡 JP-Kochi</h1>
+  <span class="badge">JR5YHK</span>
+</header>
+
+<main>
+  <div class="hero">
+    <p class="lead">QSO One Beaconの</p>
+    <p class="big">JP-Kochiで会いましょう！</p>
+    <p class="trial">（試験運用中）</p>
+  </div>
+
+  <div class="btns">
+    <!-- Listen：ブラウザで受信。この URL は QSO One アプリには切り替わらない -->
+    <a class="listen" href="https://qso1.net/beacon?room=r-c37428b9" target="_blank" rel="noopener"><b>Listen</b><span>ブラウザで聞く</span></a>
+    <!-- QSO：アプリがあればアプリのルームが開き、なければルーム紹介ページになる（アプリに切り替わるよう同じタブで開く） -->
+    <a class="qso" href="https://qso1.net/beacon/r/r-c37428b9"><b>QSO</b><span>アプリで交信する</span></a>
+  </div>
+
+  <a class="url" href="https://qso1.net/beacon/r/r-c37428b9">https://qso1.net/beacon/r/r-c37428b9</a>
+
+  <div class="card">
+    <p>このルームはDMR無線機に声を届けるために<br><strong>DMR IDの登録が必要です。</strong></p>
+    <p class="call">JR5YHK</p>
+    <p>南国市デジタル通信ハムクラブ<br>DMRデジピーター（438.730MHz）</p>
+    <p class="en" lang="en">In this room, a DMR ID is required for your voice to reach DMR radios. JR5YHK Nankoku City Kochi Pref.</p>
+  </div>
+
+  <div class="card">
+    <h2>使い方</h2>
+    <dl>
+      <dt>Listen</dt><dd>開いた画面の一覧で「JP-Kochi」の右の「Listen」を押すと聞こえます。登録は不要です。</dd>
+      <dt>QSO</dt><dd>QSO One アプリとアカウントが必要です。<br><a href="https://apps.apple.com/app/id6826741189">iPhone 版</a>　<a href="https://play.google.com/store/apps/details?id=com.qsoone.qso_one">Android 版</a></dd>
+    </dl>
+  </div>
+</main>
+</body>
+</html>

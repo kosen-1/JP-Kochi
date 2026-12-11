@@ -48,6 +48,9 @@
     .card h2 { font-size: 14px; color: #c8ccf0; margin-bottom: 4px; }
     .card dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; font-size: 13px; color: #b0b6e0; }
     .card dt { font-weight: 700; color: #fff; }
+    .card ol { list-style: none; counter-reset: n; }
+    .card ol li { counter-increment: n; position: relative; padding-left: 1.9em; margin-top: 4px; }
+    .card ol li::before { content: "(" counter(n) ")"; position: absolute; left: 0; }
     .card dd a { color: #8fb4ff; white-space: nowrap; display: inline-block; padding: 4px 0; }
   </style>
 </head>
@@ -84,7 +87,11 @@
     <h2>使い方</h2>
     <dl>
       <dt>Listen</dt><dd>開いた画面の一覧で「JP-Kochi」の右の「Listen」を押すと聞こえます。登録は不要です。</dd>
-      <dt>QSO</dt><dd>QSO One アプリとアカウントが必要です。<br><a href="https://apps.apple.com/app/id6826741189">iPhone 版</a>　<a href="https://play.google.com/store/apps/details?id=com.qsoone.qso_one">Android 版</a></dd>
+      <dt>QSO</dt><dd>交信するためには：
+        <ol>
+          <li>アマチュア無線のコールサインとDMR IDが必要です。<br>DMR IDは、<a href="https://radioid.net" target="_blank" rel="noopener">https://radioid.net</a> から取得できます。</li>
+          <li>QSO One アプリとアカウントの登録が必要です。<br><a href="https://apps.apple.com/app/id6826741189">iPhone 版</a>　<a href="https://play.google.com/store/apps/details?id=com.qsoone.qso_one">Android 版</a></li>
+        </ol></dd>
     </dl>
   </div>
 </main>
